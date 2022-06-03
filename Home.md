@@ -1,6 +1,6 @@
 # Welcome to the xWebAdministration wiki
 
-<sup>*xWebAdministration v3.3.0-preview0001*</sup>
+<sup>*xWebAdministration v3.3.0*</sup>
 
 Here you will find all the information you need to make use of the xWebAdministration
 DSC resources in the latest release. This includes details of the resources
