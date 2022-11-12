@@ -1,6 +1,6 @@
 # Welcome to the WebAdministrationDsc wiki
 
-<sup>*WebAdministrationDsc v4.0.0*</sup>
+<sup>*WebAdministrationDsc v4.0.1-preview0001*</sup>
 
 Here you will find all the information you need to make use of the WebAdministrationDsc
 DSC resources in the latest release. This includes details of the resources
