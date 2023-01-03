@@ -9,7 +9,7 @@
 | **SiteId** | Write | UInt32 | Optional. The desired IIS site Id for the website. | |
 | **PhysicalPath** | Write | String | The path to the files that compose the website. | |
 | **State** | Write | String | The state of the website. | `Started`, `Stopped` |
-| **ApplicationPool** | Write | String | The name of the website’s application pool. | |
+| **ApplicationPool** | Write | String | The name of the websiteâs application pool. | |
 | **BindingInfo** | Write | DSC_WebBindingInformation[] | Website's binding information in the form of an array of embedded instances of the DSC_WebBindingInformation CIM class. | |
 | **DefaultPage** | Write | StringArray[] | One or more names of files that will be set as Default Documents for this website. | |
 | **EnabledProtocols** | Write | String | The protocols that are enabled for the website. | |
