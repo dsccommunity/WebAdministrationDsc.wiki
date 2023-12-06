@@ -1,6 +1,7 @@
 # xIisFeatureDelegation
 
-This resource has been renamed in the latest release, see [IisFeatureDelegation](https://github.com/dsccommunity/WebAdministrationDsc/wiki/IisFeatureDelegation).
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [IisFeatureDelegation](https://github.com/dsccommunity/WebAdministrationDsc/wiki/IisFeatureDelegation). Bug fixes and new functionality will only be added to the renamed resource.
 
 ## Parameters
 
