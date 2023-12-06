@@ -1,5 +1,7 @@
 # xIisFeatureDelegation
 
+This resource has been renamed in the latest release, see [IisFeatureDelegation](https://github.com/dsccommunity/WebAdministrationDsc/wiki/IisFeatureDelegation).
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
