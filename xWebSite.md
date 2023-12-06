@@ -1,5 +1,7 @@
 # xWebSite
 
+This resource has been renamed in the latest release, see [WebSite](https://github.com/dsccommunity/WebAdministrationDsc/wiki/WebSite).
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
