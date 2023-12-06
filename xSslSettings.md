@@ -1,5 +1,8 @@
 # xSslSettings
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [SslSettings](https://github.com/dsccommunity/WebAdministrationDsc/wiki/SslSettings). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
