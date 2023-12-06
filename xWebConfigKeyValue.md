@@ -1,5 +1,8 @@
 # xWebConfigKeyValue
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [WebConfigKeyValue](https://github.com/dsccommunity/WebAdministrationDsc/wiki/WebConfigKeyValue). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
