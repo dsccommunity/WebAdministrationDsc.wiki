@@ -1,5 +1,8 @@
 # xIisMimeTypeMapping
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [IisMimeTypeMapping](https://github.com/dsccommunity/WebAdministrationDsc/wiki/IisMimeTypeMapping). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
