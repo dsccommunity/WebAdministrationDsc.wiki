@@ -1,5 +1,8 @@
 # xWebSiteDefaults
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [WebSiteDefaults](https://github.com/dsccommunity/WebAdministrationDsc/wiki/WebSiteDefaults). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
