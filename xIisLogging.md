@@ -1,5 +1,8 @@
 # xIisLogging
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [IisLogging](https://github.com/dsccommunity/WebAdministrationDsc/wiki/IisLogging). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
