@@ -1,5 +1,8 @@
 # xWebVirtualDirectory
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [WebVirtualDirectory](https://github.com/dsccommunity/WebAdministrationDsc/wiki/WebVirtualDirectory). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
