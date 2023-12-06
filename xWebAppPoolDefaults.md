@@ -1,5 +1,8 @@
 # xWebAppPoolDefaults
 
+>[!IMPORTANT]
+This resource has been renamed in the latest release, see [WebAppPoolDefaults](https://github.com/dsccommunity/WebAdministrationDsc/wiki/WebAppPoolDefaults). Bug fixes and new functionality will only be added to the renamed resource.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
