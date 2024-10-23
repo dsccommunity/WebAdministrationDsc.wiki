@@ -7,7 +7,7 @@
 | **ConfigurationPath** | Key | String | This can be either an IIS configuration path in the format computername/webroot/apphost, or the IIS module path in this format IIS:\sites\Default Web Site. | |
 | **Extension** | Key | String | The file extension to map such as .html or .xml. | |
 | **MimeType** | Key | String | The MIME type to map that extension to such as text/html. | |
-| **Ensure** | Required | String | Ensures that the MIME type mapping is Present or Absent. | `Present`, `Absent` |
+| **Ensure** | Write | String | Ensures that the MIME type mapping is Present or Absent. | `Present`, `Absent` |
 
 ## Description
 
@@ -80,11 +80,20 @@ configuration Sample_IisMimeTypeMapping_RemoveVideo
             DependsOn         = '[WindowsFeature]IIS'
         }
 
-        # we only allow the mpg Video extension on our server
+        # we only allow the mpg and mpe Video extensions on our server
         IisMimeTypeMapping Mpg
         {
             Ensure            = 'Present'
             Extension         = '.mpg'
+            MimeType          = 'video/mpeg'
+            ConfigurationPath = "IIS:\sites\$WebSiteName"
+            DependsOn         = '[WindowsFeature]IIS'
+        }
+
+        IisMimeTypeMapping Mpe
+        {
+            # Ensure defaults to 'Present'
+            Extension         = '.mpe'
             MimeType          = 'video/mpeg'
             ConfigurationPath = "IIS:\sites\$WebSiteName"
             DependsOn         = '[WindowsFeature]IIS'
