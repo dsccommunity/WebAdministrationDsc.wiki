@@ -162,7 +162,7 @@ Configuration Sample_WebSite_NewWebsite_UsingCertificateSubject
                     Protocol              = 'HTTPS'
                     Port                  = 8444
                     CertificateSubject    = 'CN=CertificateSubject'
-                    CertificateStoreName  = 'MY'
+                    CertificateStoreName  = 'My'
                 }
             )
             DependsOn       = '[File]WebContent'
@@ -262,7 +262,7 @@ Configuration Sample_WebSite_NewWebsite_UsingCertificateThumbprint
                     Protocol              = 'HTTPS'
                     Port                  = 8444
                     CertificateThumbprint = 'DEDDD963B28095837F558FE14DA1FDEFB7FA9DA7'
-                    CertificateStoreName  = 'MY'
+                    CertificateStoreName  = 'My'
                 }
             )
             DependsOn       = '[File]WebContent'
@@ -916,7 +916,7 @@ configuration Sample_WebSite_WithSSLFlags
             {
                 Protocol              = 'https'
                 Port                  = '443'
-                CertificateStoreName  = 'MY'
+                CertificateStoreName  = 'My'
                 CertificateThumbprint = 'BB84DE3EC423DDDE90C08AB3C5A828692089493C'
                 HostName              = $WebSiteName
                 IPAddress             = '*'
