@@ -103,7 +103,83 @@ Configuration Sample_WebConfigPropertyCollection_Remove
             ItemKeyName       = 'verb'
             ItemKeyValue      = 'TRACE'
             ItemPropertyName  = 'allowed'
-            ItemPropertyValue = 'false'
+            Ensure            = 'Absent'
+        }
+    }
+}
+```
+
+### Example 3
+
+Make appsettings.json inaccessible to clients.
+
+This example shows how to use the WebConfigPropertyCollection DSC resource for adding a single item configuration element.
+It will add an "add" element to the system.webServer/security/requestFiltering/hiddenSegments collection to block appsettings.json.
+
+```powershell
+Configuration Sample_WebConfigPropertyCollection_SingleItemAdd
+{
+    param
+    (
+        # Target nodes to apply the configuration.
+        [Parameter()]
+        [String[]]
+        $NodeName = 'localhost'
+    )
+
+    # Import the modules that define custom resources
+    Import-DscResource -ModuleName WebAdministrationDsc
+
+    Node $NodeName
+    {
+        WebConfigPropertyCollection "$($NodeName) - Block appsettings.json"
+        {
+            WebsitePath       = 'MACHINE/WEBROOT/APPHOST'
+            Filter            = 'system.webServer/security/requestFiltering'
+            CollectionName    = 'hiddenSegments'
+            ItemName          = 'add'
+            ItemKeyName       = '*'
+            ItemKeyValue      = 'appsettings.json'
+            ItemPropertyName  = 'segment'
+            ItemPropertyValue = 'appsettings.json'
+            Ensure            = 'Present'
+        }
+    }
+}
+```
+
+### Example 4
+
+Removes making appsettings.json inaccessible to clients.
+
+This example shows how to use the WebConfigPropertyCollection DSC resource for removing a single item configuration element.
+It will remove the "add" element from the system.webServer/security/requestFiltering/hiddenSegments collection (if present) for blocking appsettings.json.
+
+```powershell
+Configuration Sample_WebConfigPropertyCollection_SingleItemRemove
+{
+    param
+    (
+        # Target nodes to apply the configuration.
+        [Parameter()]
+        [String[]]
+        $NodeName = 'localhost'
+    )
+
+    # Import the modules that define custom resources
+    Import-DscResource -ModuleName WebAdministrationDsc
+
+    Node $NodeName
+    {
+        WebConfigPropertyCollection "$($NodeName) - Remove blocking appsettings.json"
+        {
+            WebsitePath       = 'MACHINE/WEBROOT/APPHOST'
+            Filter            = 'system.webServer/security/requestFiltering'
+            CollectionName    = 'hiddenSegments'
+            ItemName          = 'add'
+            ItemKeyName       = '*'
+            ItemKeyValue      = 'appsettings.json'
+            ItemPropertyName  = 'segment'
             Ensure            = 'Absent'
         }
     }
