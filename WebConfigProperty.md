@@ -1,12 +1,10 @@
-# WebConfigProperty
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **WebsitePath** | Key | String | Path to website location (IIS or WebAdministration format). | |
 | **Filter** | Key | String | Filter used to locate property to update. | |
 | **PropertyName** | Key | String | Name of the property to update. | |
+| **WebsitePath** | Key | String | Path to website location (IIS or WebAdministration format). | |
 | **Ensure** | Write | String | Indicates if the property and value should be present or absent. Defaults to Present. | `Present`, `Absent` |
 | **Value** | Write | String | Value of the property to update. | |
 
@@ -93,4 +91,6 @@ Configuration Sample_WebConfigProperty_Remove
     }
 }
 ```
+
+
 

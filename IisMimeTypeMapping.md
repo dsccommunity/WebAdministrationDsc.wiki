@@ -1,5 +1,3 @@
-# IisMimeTypeMapping
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -101,4 +99,6 @@ configuration Sample_IisMimeTypeMapping_RemoveVideo
     }
 }
 ```
+
+
 

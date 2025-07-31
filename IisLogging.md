@@ -1,17 +1,15 @@
-# IisLogging
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **LogPath** | Key | String | The directory to be used for logfiles | |
-| **LogFlags** | Write | StringArray[] | The W3C logging fields | `Date`, `Time`, `ClientIP`, `UserName`, `SiteName`, `ComputerName`, `ServerIP`, `Method`, `UriStem`, `UriQuery`, `HttpStatus`, `Win32Status`, `BytesSent`, `BytesRecv`, `TimeTaken`, `ServerPort`, `UserAgent`, `Cookie`, `Referer`, `ProtocolVersion`, `Host`, `HttpSubStatus` |
-| **LogPeriod** | Write | String | How often the log file should rollover | `Hourly`, `Daily`, `Weekly`, `Monthly`, `MaxSize` |
-| **LogTruncateSize** | Write | String | How large the file should be before it is truncated | |
-| **LoglocalTimeRollover** | Write | Boolean | Use the localtime for file naming and rollover | |
-| **LogFormat** | Write | String | Format of the Logfiles. Only W3C supports LogFlags | `IIS`, `W3C`, `NCSA` |
-| **LogTargetW3C** | Write | String | Specifies whether IIS will use Event Tracing or file logging | `File`, `ETW`, `File,ETW` |
 | **LogCustomFields** | Write | DSC_LogCustomField[] | Custom logging field information in the form of an array of embedded instances of DSC_LogCustomField CIM class | |
+| **LogFlags** | Write | StringArray[] | The W3C logging fields | `Date`, `Time`, `ClientIP`, `UserName`, `SiteName`, `ComputerName`, `ServerIP`, `Method`, `UriStem`, `UriQuery`, `HttpStatus`, `Win32Status`, `BytesSent`, `BytesRecv`, `TimeTaken`, `ServerPort`, `UserAgent`, `Cookie`, `Referer`, `ProtocolVersion`, `Host`, `HttpSubStatus` |
+| **LogFormat** | Write | String | Format of the Logfiles. Only W3C supports LogFlags | `IIS`, `W3C`, `NCSA` |
+| **LoglocalTimeRollover** | Write | Boolean | Use the localtime for file naming and rollover | |
+| **LogPeriod** | Write | String | How often the log file should rollover | `Hourly`, `Daily`, `Weekly`, `Monthly`, `MaxSize` |
+| **LogTargetW3C** | Write | String | Specifies whether IIS will use Event Tracing or file logging | `File`, `ETW`, `File,ETW` |
+| **LogTruncateSize** | Write | String | How large the file should be before it is truncated | |
 
 ### DSC_LogCustomField
 
@@ -233,4 +231,6 @@ configuration Sample_IisLogging_Truncate
     }
 }
 ```
+
+
 

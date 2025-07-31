@@ -1,12 +1,10 @@
-# WebAppPoolDefaults
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
-| **ManagedRuntimeVersion** | Write | String | applicationPools/applicationPoolDefaults/managedRuntimeVersion | ``, `v2.0`, `v4.0` |
 | **IdentityType** | Write | String | applicationPools/applicationPoolDefaults/processModel/identityType | `ApplicationPoolIdentity`, `LocalService`, `LocalSystem`, `NetworkService` |
+| **ManagedRuntimeVersion** | Write | String | applicationPools/applicationPoolDefaults/managedRuntimeVersion | ``, `v2.0`, `v4.0` |
 
 ## Description
 
@@ -52,4 +50,6 @@ Configuration Sample_WebAppPoolDefaults
     }
 }
 ```
+
+
 

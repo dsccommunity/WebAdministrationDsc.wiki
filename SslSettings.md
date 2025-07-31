@@ -1,5 +1,3 @@
-# SslSettings
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -48,4 +46,6 @@ configuration Sample_SslSettings_RequireCert
     }
 }
 ```
+
+
 

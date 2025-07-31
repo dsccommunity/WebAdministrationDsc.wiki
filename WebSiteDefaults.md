@@ -1,15 +1,13 @@
-# WebSiteDefaults
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
-| **LogFormat** | Write | String | sites/siteDefaults/logFile/logFormat | `W3C`, `IIS`, `NCSA`, `Custom` |
-| **LogDirectory** | Write | String | sites/siteDefaults/logFile/directory | |
-| **TraceLogDirectory** | Write | String | sites/siteDefaults/traceFailedRequestsLogging/directory | |
-| **DefaultApplicationPool** | Write | String | sites/applicationDefaults/applicationPool | |
 | **AllowSubDirConfig** | Write | String | sites/virtualDirectoryDefaults/allowSubDirConfig | `true`, `false` |
+| **DefaultApplicationPool** | Write | String | sites/applicationDefaults/applicationPool | |
+| **LogDirectory** | Write | String | sites/siteDefaults/logFile/directory | |
+| **LogFormat** | Write | String | sites/siteDefaults/logFile/logFormat | `W3C`, `IIS`, `NCSA`, `Custom` |
+| **TraceLogDirectory** | Write | String | sites/siteDefaults/traceFailedRequestsLogging/directory | |
 
 ## Description
 
@@ -56,4 +54,6 @@ Configuration Sample_WebSiteDefaults
     }
 }
 ```
+
+
 

@@ -1,11 +1,9 @@
-# IisFeatureDelegation
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | Specifies the configuration path. This can be either an IIS configuration path in the format computer machine/webroot/apphost, or the IIS module path in this format IIS:\sites\Default Web Site. | |
 | **Filter** | Key | String | Specifies the IIS configuration section to lock or unlock. | |
+| **Path** | Key | String | Specifies the configuration path. This can be either an IIS configuration path in the format computer machine/webroot/apphost, or the IIS module path in this format IIS:\sites\Default Web Site. | |
 | **OverrideMode** | Required | String | Determines whether to lock or unlock the specified section. | `Allow`, `Deny` |
 
 ## Description
@@ -128,4 +126,6 @@ configuration Example
     }
 }
 ```
+
+
 

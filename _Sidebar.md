@@ -1,6 +1,7 @@
-# WebAdministrationDsc Module
- 
-- [Home](Home)
+﻿[Home](Home)
+
+### Resources
+
 - [IisFeatureDelegation](IisFeatureDelegation)
 - [IisLogging](IisLogging)
 - [IisMimeTypeMapping](IisMimeTypeMapping)
@@ -15,18 +16,3 @@
 - [WebSite](WebSite)
 - [WebSiteDefaults](WebSiteDefaults)
 - [WebVirtualDirectory](WebVirtualDirectory)
-- [xIisFeatureDelegation](xIisFeatureDelegation)
-- [xIisHandler](xIisHandler)
-- [xIisLogging](xIisLogging)
-- [xIisMimeTypeMapping](xIisMimeTypeMapping)
-- [xIisModule](xIisModule)
-- [xSslSettings](xSslSettings)
-- [xWebApplication](xWebApplication)
-- [xWebAppPool](xWebAppPool)
-- [xWebAppPoolDefaults](xWebAppPoolDefaults)
-- [xWebConfigKeyValue](xWebConfigKeyValue)
-- [xWebConfigProperty](xWebConfigProperty)
-- [xWebConfigPropertyCollection](xWebConfigPropertyCollection)
-- [xWebSite](xWebSite)
-- [xWebSiteDefaults](xWebSiteDefaults)
-- [xWebVirtualDirectory](xWebVirtualDirectory)

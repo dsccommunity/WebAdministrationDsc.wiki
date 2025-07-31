@@ -1,18 +1,16 @@
-# WebConfigPropertyCollection
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **WebsitePath** | Key | String | Path to website location (IIS or WebAdministration format). | |
-| **Filter** | Key | String | Filter used to locate property collection to update. | |
 | **CollectionName** | Key | String | Name of the property collection to update. | |
-| **ItemName** | Key | String | Name of the property collection item to update. | |
+| **Filter** | Key | String | Filter used to locate property collection to update. | |
 | **ItemKeyName** | Key | String | Name of the key of the property collection item to update. | |
 | **ItemKeyValue** | Key | String | Value of the key of the property collection item to update. | |
+| **ItemName** | Key | String | Name of the property collection item to update. | |
 | **ItemPropertyName** | Key | String | Name of the property of the property collection item to update. | |
-| **ItemPropertyValue** | Write | String | Value of the property of the property collection item to update. | |
+| **WebsitePath** | Key | String | Path to website location (IIS or WebAdministration format). | |
 | **Ensure** | Write | String | Indicates if the property and value of the property collection item should be present or absent. Defaults to Present. | `Present`, `Absent` |
+| **ItemPropertyValue** | Write | String | Value of the property of the property collection item to update. | |
 
 ## Description
 
@@ -185,4 +183,6 @@ Configuration Sample_WebConfigPropertyCollection_SingleItemRemove
     }
 }
 ```
+
+
 

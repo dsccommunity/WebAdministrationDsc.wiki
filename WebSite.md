@@ -1,32 +1,30 @@
-# WebSite
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Write | String | Ensures that the website is Present or Absent. Defaults to Present. | `Present`, `Absent` |
 | **Name** | Key | String | The desired name of the website. | |
-| **SiteId** | Write | UInt32 | Optional. The desired IIS site Id for the website. | |
-| **PhysicalPath** | Write | String | The path to the files that compose the website. | |
-| **State** | Write | String | The state of the website. | `Started`, `Stopped` |
 | **ApplicationPool** | Write | String | The name of the websiteâs application pool. | |
+| **ApplicationType** | Write | String | Adds a AutostartProvider ApplicationType | |
+| **AuthenticationInfo** | Write | DSC_WebAuthenticationInformation | Hashtable containing authentication information (Anonymous, Basic, Digest, Windows) | |
 | **BindingInfo** | Write | DSC_WebBindingInformation[] | Website's binding information in the form of an array of embedded instances of the DSC_WebBindingInformation CIM class. | |
 | **DefaultPage** | Write | StringArray[] | One or more names of files that will be set as Default Documents for this website. | |
 | **EnabledProtocols** | Write | String | The protocols that are enabled for the website. | |
-| **ServerAutoStart** | Write | Boolean | When set to $true this will enable Autostart on a Website | |
-| **AuthenticationInfo** | Write | DSC_WebAuthenticationInformation | Hashtable containing authentication information (Anonymous, Basic, Digest, Windows) | |
+| **Ensure** | Write | String | Ensures that the website is Present or Absent. Defaults to Present. | `Present`, `Absent` |
+| **LogCustomFields** | Write | DSC_LogCustomFieldInformation[] | Custom logging field information in the form of an array of embedded instances of DSC_LogCustomFieldInformation CIM class | |
+| **LogFlags** | Write | StringArray[] | The W3C logging fields | `Date`, `Time`, `ClientIP`, `UserName`, `SiteName`, `ComputerName`, `ServerIP`, `Method`, `UriStem`, `UriQuery`, `HttpStatus`, `Win32Status`, `BytesSent`, `BytesRecv`, `TimeTaken`, `ServerPort`, `UserAgent`, `Cookie`, `Referer`, `ProtocolVersion`, `Host`, `HttpSubStatus` |
+| **LogFormat** | Write | String | Format of the Logfiles. Only W3C supports LogFlags | `IIS`, `W3C`, `NCSA` |
+| **LoglocalTimeRollover** | Write | Boolean | Use the localtime for file naming and rollover | |
+| **LogPath** | Write | String | The directory to be used for logfiles | |
+| **LogPeriod** | Write | String | How often the log file should rollover | `Hourly`, `Daily`, `Weekly`, `Monthly`, `MaxSize` |
+| **LogTargetW3C** | Write | String | Specifies whether IIS will use Event Tracing or file logging | `File`, `ETW`, `File,ETW` |
+| **LogTruncateSize** | Write | String | How large the file should be before it is truncated | |
+| **PhysicalPath** | Write | String | The path to the files that compose the website. | |
 | **PreloadEnabled** | Write | Boolean | When set to $true this will allow WebSite to automatically start without a request | |
+| **ServerAutoStart** | Write | Boolean | When set to $true this will enable Autostart on a Website | |
 | **ServiceAutoStartEnabled** | Write | Boolean | When set to `$true` this will enable application Autostart (application initalization without an initial request) on a Website | |
 | **ServiceAutoStartProvider** | Write | String | Adds a AutostartProvider | |
-| **ApplicationType** | Write | String | Adds a AutostartProvider ApplicationType | |
-| **LogPath** | Write | String | The directory to be used for logfiles | |
-| **LogFlags** | Write | StringArray[] | The W3C logging fields | `Date`, `Time`, `ClientIP`, `UserName`, `SiteName`, `ComputerName`, `ServerIP`, `Method`, `UriStem`, `UriQuery`, `HttpStatus`, `Win32Status`, `BytesSent`, `BytesRecv`, `TimeTaken`, `ServerPort`, `UserAgent`, `Cookie`, `Referer`, `ProtocolVersion`, `Host`, `HttpSubStatus` |
-| **LogPeriod** | Write | String | How often the log file should rollover | `Hourly`, `Daily`, `Weekly`, `Monthly`, `MaxSize` |
-| **LogTruncateSize** | Write | String | How large the file should be before it is truncated | |
-| **LoglocalTimeRollover** | Write | Boolean | Use the localtime for file naming and rollover | |
-| **LogFormat** | Write | String | Format of the Logfiles. Only W3C supports LogFlags | `IIS`, `W3C`, `NCSA` |
-| **LogTargetW3C** | Write | String | Specifies whether IIS will use Event Tracing or file logging | `File`, `ETW`, `File,ETW` |
-| **LogCustomFields** | Write | DSC_LogCustomFieldInformation[] | Custom logging field information in the form of an array of embedded instances of DSC_LogCustomFieldInformation CIM class | |
+| **SiteId** | Write | UInt32 | Optional. The desired IIS site Id for the website. | |
+| **State** | Write | String | The state of the website. | `Started`, `Stopped` |
 
 ### DSC_WebBindingInformation
 
@@ -36,12 +34,12 @@
 | --- | --- | --- | --- | --- |
 | **Protocol** | Required | String | The protocol of the binding. This property is required. The acceptable values for this property are: http, https, msmq.formatname, net.msmq, net.pipe, net.tcp. | `http`, `https`, `msmq.formatname`, `net.msmq`, `net.pipe`, `net.tcp` |
 | **BindingInformation** | Write | String | The binding information in the form a colon-delimited string that includes the IP address, port, and host name of the binding. This property is ignored for http and https bindings if at least one of the following properties is specified: IPAddress, Port, HostName. | |
+| **CertificateStoreName** | Write | String | The name of the certificate store where the certificate is located. This property is only applicable for https bindings. The acceptable values for this property are: My, WebHosting. The default value is My. | `My`, `WebHosting` |
+| **CertificateSubject** | Write | String | The subject of the certificate if the thumbprint isn't known. This property is only applicable for https bindings. | |
+| **CertificateThumbprint** | Write | String | The thumbprint of the certificate. This property is only applicable for https bindings. | |
+| **HostName** | Write | String | The host name of the binding. This property is only applicable for http and https bindings. | |
 | **IPAddress** | Write | String | The IP address of the binding. This property is only applicable for http and https bindings. The default value is *. | |
 | **Port** | Write | UInt16 | The port of the binding. The value must be a positive integer between 1 and 65535. This property is only applicable for http (the default value is 80) and https (the default value is 443) bindings. | |
-| **HostName** | Write | String | The host name of the binding. This property is only applicable for http and https bindings. | |
-| **CertificateThumbprint** | Write | String | The thumbprint of the certificate. This property is only applicable for https bindings. | |
-| **CertificateSubject** | Write | String | The subject of the certificate if the thumbprint isn't known. This property is only applicable for https bindings. | |
-| **CertificateStoreName** | Write | String | The name of the certificate store where the certificate is located. This property is only applicable for https bindings. The acceptable values for this property are: My, WebHosting. The default value is My. | `My`, `WebHosting` |
 | **SslFlags** | Write | String | The type of binding used for Secure Sockets Layer (SSL) certificates. This property is supported in IIS 8.0 or later, and is only applicable for https bindings. | `0`, `1`, `2`, `3` |
 
 ### DSC_WebAuthenticationInformation
@@ -61,10 +59,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **LogFieldName** | Write | String | Field name to identify the custom field within the log file. Please note that the field name cannot contain spaces. | |
-| **SourceType** | Write | String | The acceptable values for this property are: RequestHeader, ResponseHeader or ServerVariable (note that enhanced logging cannot log a server variable with a name that contains lower-case characters - to include a server variable in the event log just make sure that its name consists of all upper-case characters). | `RequestHeader`, `ResponseHeader`, `ServerVariable` |
-| **SourceName** | Write | String | Name of the HTTP header or server variable (depending on the Source Type you selected) that contains a value that you want to log. | |
 | **Ensure** | Write | String | Indicates if the custom log field should be present or absent. Defaults to Present. | `Present`, `Absent` |
+| **LogFieldName** | Write | String | Field name to identify the custom field within the log file. Please note that the field name cannot contain spaces. | |
+| **SourceName** | Write | String | Name of the HTTP header or server variable (depending on the Source Type you selected) that contains a value that you want to log. | |
+| **SourceType** | Write | String | The acceptable values for this property are: RequestHeader, ResponseHeader or ServerVariable (note that enhanced logging cannot log a server variable with a name that contains lower-case characters - to include a server variable in the event log just make sure that its name consists of all upper-case characters). | `RequestHeader`, `ResponseHeader`, `ServerVariable` |
 
 ## Description
 
@@ -424,7 +422,6 @@ Configuration Sample_WebSite_NewWebsiteFromConfigurationData
     }
 }
 
-# Hashtable to define the environmental data
 $ConfigurationData = @{
     # Node specific data
     AllNodes = @(
@@ -926,4 +923,6 @@ configuration Sample_WebSite_WithSSLFlags
     }
 }
 ```
+
+
 

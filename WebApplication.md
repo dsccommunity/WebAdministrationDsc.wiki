@@ -1,21 +1,19 @@
-# WebApplication
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Website** | Key | String | Name of website with which web application is associated | |
 | **Name** | Key | String | Name of web application | |
-| **WebAppPool** | Required | String | Web application pool for the web application | |
+| **Website** | Key | String | Name of website with which web application is associated | |
 | **PhysicalPath** | Required | String | Physical path for the web application directory | |
-| **Ensure** | Write | String | Whether web application should be present or absent | `Present`, `Absent` |
-| **SslFlags** | Write | StringArray[] | SSLFlags for the application | ``, `Ssl`, `SslNegotiateCert`, `SslRequireCert`, `Ssl128` |
+| **WebAppPool** | Required | String | Web application pool for the web application | |
+| **ApplicationType** | Write | String | Adds a AutostartProvider ApplicationType | |
 | **AuthenticationInfo** | Write | DSC_WebApplicationAuthenticationInformation | Hashtable containing authentication information (Anonymous, Basic, Digest, Windows) | |
+| **EnabledProtocols** | Write | StringArray[] | Adds EnabledProtocols on an Application | `http`, `https`, `net.tcp`, `net.msmq`, `net.pipe` |
+| **Ensure** | Write | String | Whether web application should be present or absent | `Present`, `Absent` |
 | **PreloadEnabled** | Write | Boolean | Allows a Application to automatically start without a request | |
 | **ServiceAutoStartEnabled** | Write | Boolean | Enables Autostart on an Application. | |
 | **ServiceAutoStartProvider** | Write | String | Adds a AutostartProvider | |
-| **ApplicationType** | Write | String | Adds a AutostartProvider ApplicationType | |
-| **EnabledProtocols** | Write | StringArray[] | Adds EnabledProtocols on an Application | `http`, `https`, `net.tcp`, `net.msmq`, `net.pipe` |
+| **SslFlags** | Write | StringArray[] | SSLFlags for the application | ``, `Ssl`, `SslNegotiateCert`, `SslRequireCert`, `Ssl128` |
 
 ### DSC_WebApplicationAuthenticationInformation
 
@@ -181,4 +179,6 @@ configuration Sample_WebApplication
     }
 }
 ```
+
+
 

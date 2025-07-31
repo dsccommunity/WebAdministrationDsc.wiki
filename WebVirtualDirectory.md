@@ -1,12 +1,10 @@
-# WebVirtualDirectory
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Website** | Key | String | Name of website with which Web Application is associated | |
-| **WebApplication** | Key | String | Web application name for the virtual directory | |
 | **Name** | Key | String | Name of virtual directory | |
+| **WebApplication** | Key | String | Web application name for the virtual directory | |
+| **Website** | Key | String | Name of website with which Web Application is associated | |
 | **PhysicalPath** | Required | String | Physical path for the virtual directory | |
 | **Credential** | Write | PSCredential | Credential to use for accessing the virtual directory | |
 | **Ensure** | Write | String | Whether virtual directory should be present or absent | `Present`, `Absent` |
@@ -179,4 +177,6 @@ configuration Sample_WebVirtualDirectory_NewVirtualDirectory
     }
 }
 ```
+
+
 

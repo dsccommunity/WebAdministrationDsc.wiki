@@ -1,5 +1,3 @@
-# IisModule
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -8,9 +6,9 @@
 | **Name** | Required | String | The logical name of the module to add to IIS. | |
 | **RequestPath** | Required | String | The allowed request Path example: *.php | |
 | **Verb** | Required | StringArray[] | The supported verbs for the module. | |
-| **SiteName** | Write | String | The IIS Site to register the module. | |
 | **Ensure** | Write | String | Should the module be present or absent. | `Present`, `Absent` |
 | **ModuleType** | Write | String | The type of the module. | `FastCgiModule` |
+| **SiteName** | Write | String | The IIS Site to register the module. | |
 | **EndPointSetup** | Read | Boolean | The End Point is setup.  Such as a Fast Cgi endpoint. | |
 
 ## Description
@@ -24,5 +22,7 @@ The `IisModule` DSC resource is used to...
 ## Known issues
 
 All issues are not listed here, see [here for all open issues](https://github.com/dsccommunity/WebAdministrationDsc/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+IisModule).
+
+
 
 
